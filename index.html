@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#080d14">
+  <title>夜间唱片室</title>
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="player.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="夜间唱片室首页">
+      <span class="brand-mark" aria-hidden="true"></span>
+      <span class="brand-name">夜间唱片室</span>
+    </a>
+    <nav class="primary-nav" aria-label="主导航">
+      <a href="#library" data-view="library">歌单库</a>
+      <a href="#playing" data-view="playing">正在播放</a>
+    </nav>
+  </header>
+  <main>
+    <section id="home-view" class="page-view dashboard" aria-labelledby="home-title" hidden>
+      <div class="home-hero">
+        <div class="home-copy">
+          <h1 id="home-title">夜间唱片室</h1>
+          <p id="home-intro" hidden></p>
+          <button id="home-play" class="play-list" type="button" disabled>播放歌单</button>
+        </div>
+      </div>
+      <section class="home-library" aria-labelledby="home-library-title">
+        <h2 id="home-library-title">我的歌单</h2>
+        <div class="playlist-grid" id="home-lists"></div>
+      </section>
+    </section>
+    <section id="library-view" class="page-view content-width" aria-labelledby="library-title" hidden>
+      <h1 id="library-title">歌单库</h1>
+      <p id="library-count" class="count" role="status">正在加载歌单…</p>
+      <div class="playlist-grid" id="library-lists"></div>
+    </section>
+    <section id="playing-view" class="page-view" aria-labelledby="playing-title" hidden>
+      <div class="listening-stage">
+        <div class="playing-copy">
+          <div class="stage-cover" aria-hidden="true"></div>
+          <a id="playing-list" href="#library">选择歌单</a>
+          <h1 id="playing-title">尚未播放</h1>
+          <p id="playing-artist" class="count"></p>
+          <div class="timeline"><span id="big-elapsed">0:00</span><input id="big-seek" type="range" min="0" max="1" value="0" step="0.1" aria-label="播放进度" disabled><span id="big-duration">0:00</span></div>
+          <div class="playing-controls">
+            <button id="big-previous" class="icon-button" type="button" aria-label="上一首" disabled></button>
+            <button id="big-toggle" class="icon-button toggle" type="button" aria-label="播放" disabled></button>
+            <button id="big-next" class="icon-button" type="button" aria-label="下一首" disabled></button>
+          </div>
+          <p id="stage-status" class="status" role="status" hidden></p>
+        </div>
+        <section id="lyrics" class="lyrics" aria-labelledby="lyrics-title">
+          <h2 id="lyrics-title">歌词</h2>
+          <p id="lyrics-status" class="count" role="status">播放歌曲后可查看歌词。</p>
+          <ol id="lyrics-lines" class="lyrics-lines" hidden></ol>
+        </section>
+      </div>
+      <section class="queue content-width" aria-labelledby="queue-title">
+        <h2 id="queue-title">接下来播放</h2>
+        <p id="queue-empty" class="count">选择歌单或歌曲后，会显示接下来的曲目。</p>
+        <ol id="queue-tracks" class="track-list"></ol>
+        <a id="next-list" class="next-list" href="#library" hidden></a>
+      </section>
+    </section>
+    <div id="playlist-view" class="page-view content-width" hidden>
+      <a class="back-link" href="#library">← 歌单库</a>
+      <section class="hero" aria-labelledby="playlist-title">
+        <div class="cover" aria-hidden="true"></div>
+        <div class="hero-copy">
+          <h1 id="playlist-title"></h1>
+          <p id="count" class="count"></p>
+          <div id="playlist-description" class="playlist-description" hidden></div>
+          <button id="play-list" class="play-list" type="button" disabled>从头播放</button>
+        </div>
+      </section>
+      <section class="tracks" aria-labelledby="tracks-title">
+        <h2 id="tracks-title">曲目</h2>
+        <p id="status" class="status" role="status" hidden></p>
+        <div id="tracks"></div>
+      </section>
+    </div>
+  </main>
+  <footer class="player" aria-label="播放器">
+    <a class="now-playing" href="#playing" aria-label="打开正在播放界面">
+      <span class="mini-cover" aria-hidden="true"></span>
+      <div><strong id="now-title">尚未播放</strong><span id="now-artist">从歌单中选择一首歌</span></div>
+    </a>
+    <div class="transport">
+      <div class="controls">
+        <button id="previous" class="icon-button" type="button" aria-label="上一首" disabled></button>
+        <button id="toggle" class="icon-button toggle" type="button" aria-label="播放" disabled></button>
+        <button id="next" class="icon-button" type="button" aria-label="下一首" disabled></button>
+      </div>
+      <div class="timeline"><span id="elapsed">0:00</span><input id="seek" type="range" min="0" max="1" value="0" step="0.1" aria-label="播放进度" disabled><span id="duration">0:00</span></div>
+    </div>
+    <div class="volume"><a class="lyrics-link" href="#playing">歌词</a><button id="mute" class="icon-button" type="button" aria-label="静音"></button><input id="volume" type="range" min="0" max="1" value="0.8" step="0.01" aria-label="音量"></div>
+  </footer>
+  <audio id="audio" preload="metadata"></audio>
+</body>
+</html>

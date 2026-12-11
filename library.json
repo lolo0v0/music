@@ -1,0 +1,115 @@
+[
+  {
+    "id": "人间纵深",
+    "name": "人间纵深",
+    "description": [
+      "从精神的迷雾走向现实的荒原，从私人情绪深入时代的褶皱。",
+      "途经孤独、遗憾、亲情、衰老与不甘，在生活的重压之下，寻找生命尚未熄灭的回响。",
+      "向人间深处走去，直至灵魂迎风而立。"
+    ],
+    "chapters": [
+      "第一章｜浮游·精神迷雾",
+      "第二章｜回望·人间烟火",
+      "第三章｜下潜·现实褶皱",
+      "第四章｜破土·生命回响"
+    ],
+    "tracks": [
+      {
+        "title": "水星记",
+        "artist": "郭顶",
+        "file": "水星记 - 郭顶.mp3",
+        "lyrics": "水星记 - 郭顶.lrc",
+        "number": "01",
+        "chapter": 0
+      },
+      {
+        "title": "海浪",
+        "artist": "deca joins",
+        "file": "海浪 - deca joins.mp3",
+        "lyrics": "海浪 - deca joins.lrc",
+        "number": "02",
+        "chapter": 0
+      },
+      {
+        "title": "出现又离开（Live）",
+        "artist": "梁博",
+        "file": "出现又离开 (Live) - 梁博.mp3",
+        "lyrics": "出现又离开 (Live) - 梁博.lrc",
+        "number": "03",
+        "chapter": 0
+      },
+      {
+        "title": "安和桥",
+        "artist": "宋冬野",
+        "file": "安和桥 - 宋冬野.mp3",
+        "lyrics": "安和桥 - 宋冬野.lrc",
+        "number": "04",
+        "chapter": 1
+      },
+      {
+        "title": "我记得",
+        "artist": "赵雷",
+        "file": "我记得 - 赵雷.mp3",
+        "lyrics": "我记得 - 赵雷.lrc",
+        "number": "05",
+        "chapter": 1
+      },
+      {
+        "title": "父亲写的散文诗",
+        "artist": "李健",
+        "file": "父亲写的散文诗 (Live) - 李健.mp3",
+        "lyrics": "父亲写的散文诗 (Live) - 李健.lrc",
+        "number": "06",
+        "chapter": 1
+      },
+      {
+        "title": "山丘",
+        "artist": "李宗盛",
+        "file": "山丘 - 李宗盛.mp3",
+        "lyrics": "山丘 - 李宗盛.lrc",
+        "number": "07",
+        "chapter": 2
+      },
+      {
+        "title": "历历万乡",
+        "artist": "陈粒",
+        "file": "历历万乡 - 陈粒.mp3",
+        "lyrics": "历历万乡 - 陈粒.lrc",
+        "number": "08",
+        "chapter": 2
+      },
+      {
+        "title": "我用什么把你留住",
+        "artist": "福禄寿FloruitShow",
+        "file": "我用什么把你留住 (Live) - 福禄寿FloruitShow.mp3",
+        "lyrics": "我用什么把你留住 (Live) - 福禄寿FloruitShow.lrc",
+        "number": "09",
+        "chapter": 2
+      },
+      {
+        "title": "杀死那个石家庄人",
+        "artist": "万能青年旅店",
+        "file": "万能青年旅店 - 杀死那个石家庄人.mp3",
+        "lyrics": "万能青年旅店 - 杀死那个石家庄人.lrc",
+        "number": "10",
+        "chapter": 3
+      },
+      {
+        "title": "山海",
+        "artist": "草东没有派对",
+        "file": "山海 - 草东没有派对.mp3",
+        "lyrics": "山海 - 草东没有派对.lrc",
+        "number": "11",
+        "chapter": 3
+      },
+      {
+        "title": "野子",
+        "artist": "苏运莹",
+        "file": "野子 (Live) - 苏运莹.mp3",
+        "lyrics": "野子 (Live) - 苏运莹.lrc",
+        "number": "12",
+        "chapter": 3
+      }
+    ]
+  }
+]
