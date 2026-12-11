@@ -49,4 +49,4 @@ node scripts/preview.mjs
 
 ## GitHub Pages
 
-审核通过后，将文件推送到目标仓库。在仓库的 Pages 设置中选择 GitHub Actions，再手动运行 `Publish music player to GitHub Pages` 工作流。每次发布都会重新解析歌单。更新曲库并推送后，重新运行工作流即可发布变更。
+站点从 `main` 分支的根目录发布。更新歌单或音频后，先运行 `node scripts/build-library.mjs`，再把改动和生成的 `library.json` 一起提交到 `main`。GitHub Pages 会自动发布分支上的新版本。
