@@ -1,6 +1,19 @@
 name: Publish music player to GitHub Pages
 
 on:
+  push:
+    branches:
+      - main
+    paths:
+      - index.html
+      - style.css
+      - player.js
+      - library.json
+      - songs/**
+      - assets/**
+      - playlists/**
+      - scripts/build-library.mjs
+      - .github/workflows/pages.yml
   workflow_dispatch:
 
 permissions:
