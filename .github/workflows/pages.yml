@@ -1,6 +1,19 @@
 name: Publish music player to GitHub Pages
 
 on:
+  push:
+    branches:
+      - main
+    paths:
+      - index.html
+      - style.css
+      - player.js
+      - library.json
+      - songs/**
+      - assets/**
+      - playlists/**
+      - scripts/build-library.mjs
+      - .github/workflows/pages.yml
   workflow_dispatch:
 
 permissions:
@@ -9,12 +22,13 @@ permissions:
   id-token: write
 
 concurrency:
-  group: github-pages
+  group: pages
   cancel-in-progress: false
 
 jobs:
   deploy:
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
@@ -30,5 +44,5 @@ jobs:
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
-      - uses: actions/deploy-pages@v4
+      - uses: actions/deploy-pages@v5
         id: deployment

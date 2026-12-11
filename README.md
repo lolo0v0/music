@@ -51,4 +51,6 @@ node scripts/preview.mjs
 
 ## GitHub Pages
 
-站点从 `main` 分支的根目录发布。更新歌单或音频后，先运行 `node scripts/build-library.mjs`，再把改动和生成的 `library.json` 一起提交到 `main`。GitHub Pages 会自动发布分支上的新版本。
+站点通过 GitHub Actions 发布。更新歌单或音频后，先运行 `node scripts/build-library.mjs`，再把改动和生成的 `library.json` 一起提交到 `main`。推送后工作流会自动重新生成曲库、打包静态站点并发布。
+
+也可以在 Actions 页面手动运行 `Publish music player to GitHub Pages`。
